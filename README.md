@@ -1,14 +1,16 @@
 # 物理立体知识地图
 Assisted by Claude
-[项目主页](https://bob0425.github.io/physics-3d-map/) · [下载与校验](https://github.com/Bob0425/physics-3d-map/releases/tag/v1.0.0)
+[项目主页](https://bob0425.github.io/physics-3d-map/) · [旧版 Windows 下载与校验](https://github.com/Bob0425/physics-3d-map/releases/tag/v1.0.0)
 
-从地图上的一个知识点出发，查看公式成立的条件、推导过程和常见考法，再用对应的题目检验自己。两个版本共用 **6 个板块、75 类考法、176 种解题方法和 1,472 道练习题**，覆盖力学、振动与波、热学、电磁学、波动光学和近代物理。
+从地图上的一个知识点出发，查看公式成立的条件、推导过程和常见考法，再用对应的题目检验自己。全册含 **6 个板块、75 类考法和 1,745 道练习题**，覆盖力学、振动与波、热学、电磁学、波动光学和近代物理。
 
 | 地图版 | 纯色版 |
 | :--- | :--- |
 | [![地图版界面](preview/map.jpg)](https://bob0425.github.io/physics-3d-map/map.html) | [![纯色版界面](preview/solid.jpg)](https://bob0425.github.io/physics-3d-map/solid.html) |
 | 用山体、海面和道路辨认知识点的位置与联系。 | 用分层色块突出知识结构，减少纹理干扰。 |
-| [在线打开地图版](https://bob0425.github.io/physics-3d-map/map.html) · [下载 Windows EXE](https://github.com/Bob0425/physics-3d-map/releases/download/v1.0.0/Physics-Map-windows-x64.exe) | [在线打开纯色版](https://bob0425.github.io/physics-3d-map/solid.html) · [下载 Windows EXE](https://github.com/Bob0425/physics-3d-map/releases/download/v1.0.0/Physics-Solid-windows-x64.exe) |
+| [在线打开地图版](https://bob0425.github.io/physics-3d-map/map.html) · [下载旧版 Windows EXE](https://github.com/Bob0425/physics-3d-map/releases/download/v1.0.0/Physics-Map-windows-x64.exe) | [在线打开纯色版](https://bob0425.github.io/physics-3d-map/solid.html) · [下载旧版 Windows EXE](https://github.com/Bob0425/physics-3d-map/releases/download/v1.0.0/Physics-Solid-windows-x64.exe) |
+
+上册含 **4 个板块、40 类考法和 1,260 道练习题**，覆盖力学、振动与波动、热学和狭义相对论。可在线打开[上册地图版](https://bob0425.github.io/physics-3d-map/upper/map.html)或[上册纯色版](https://bob0425.github.io/physics-3d-map/upper/solid.html)。全册和上册分别保存学习进度。
 
 ## 怎样复习一个考点
 
@@ -20,11 +22,11 @@ Assisted by Claude
 
 ## 离线使用
 
-**Windows 10 / 11 x64**　任选上表中的一个 EXE 即可。程序内含题库和题图，需要 .NET Framework 4.7.2 或更新版本以及 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)。程序未签名，可用 PowerShell 执行 `Get-FileHash .\Physics-*-windows-x64.exe`，与发布页的 `SHA256SUMS.txt` 对照。
+**旧版 Windows 10 / 11 x64（v1.0.0）**　任选上表中的一个 EXE 即可。程序内含题库和题图，需要 .NET Framework 4.7.2 或更新版本以及 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)。程序未签名，可用 PowerShell 执行 `Get-FileHash .\Physics-*-windows-x64.exe`，与发布页的 `SHA256SUMS.txt` 对照。
 
-**其他系统**　在发布页下载对应的 `Physics-Map-offline.zip` 或 `Physics-Solid-offline.zip`。完整解压后，用 Chrome、Edge 或 Safari 打开其中的 `index.html`。保留同目录下的 `pk` 题图文件夹以及地图版的 `pic` 纹理文件夹。
+**新版离线网页**　在[项目主页](https://bob0425.github.io/physics-3d-map/)选择对应册次和风格的 ZIP，也可在 [downloads](downloads/) 找到四个原始压缩包。完整解压后，用 Chrome、Edge 或 Safari 打开其中的 `index.html`。保留同目录下的 `pk` 题图文件夹以及地图版的 `pic` 纹理文件夹。
 
-**学习记录**　同一浏览器配置下的两个在线版可共用做题记录和已存试卷。两个 EXE 在同一 Windows 账户下共用桌面存档。切换版本前请先关闭原来的页面或窗口，避免同时写入。网页版、桌面版和解压后打开的本地网页之间没有自动同步。清除浏览器站点数据会删除对应的网页记录。
+**学习记录**　同一浏览器配置下同一册的两个在线版可共用做题记录和已存试卷。两个 EXE 在同一 Windows 账户下共用桌面存档。切换版本前请先关闭原来的页面或窗口，避免同时写入。网页版、桌面版和解压后打开的本地网页之间没有自动同步。清除浏览器站点数据会删除对应的网页记录。
 
 ## 从源码运行与构建
 
