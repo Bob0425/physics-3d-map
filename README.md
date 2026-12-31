@@ -1,5 +1,5 @@
 # 物理立体知识地图
-
+Assisted by Claude
 [项目主页](https://bob0425.github.io/physics-3d-map/) · [下载与校验](https://github.com/Bob0425/physics-3d-map/releases/tag/v1.0.0)
 
 从地图上的一个知识点出发，查看公式成立的条件、推导过程和常见考法，再用对应的题目检验自己。两个版本共用 **6 个板块、75 类考法、176 种解题方法和 1,472 道练习题**，覆盖力学、振动与波、热学、电磁学、波动光学和近代物理。
@@ -15,7 +15,7 @@
 以变加速运动为例，先看题目给出的加速度是时间、速度还是位置的函数。三种情形分别对应不同的变量分离方式，可以沿着下面的路径复习。
 
 1. 打开[方法总结](https://bob0425.github.io/physics-3d-map/map.html#how)，选择「力学」下的「运动学：求导与积分」，对照各方法的适用条件。需要回看公式来源时，打开[公式推导](https://bob0425.github.io/physics-3d-map/map.html#der)。
-2. 点击「练这个考法」进入[专题训练](https://bob0425.github.io/physics-3d-map/map.html#train)。做完再看解析，遇到不熟悉的考点可以标记「不会」。
+2. 点击「练这个考法」进入[专题训练](https://bob0425.github.io/physics-3d-map/map.html#train)。做完再看解析（Assisted by Claude），遇到不熟悉的考点可以标记「不会」。
 3. 在[错题与进度](https://bob0425.github.io/physics-3d-map/map.html#log)里找出薄弱环节，到[组题导出](https://bob0425.github.io/physics-3d-map/map.html#paper)选题。选择「导出 Word」可以编辑公式，选择「打印 / 存成 PDF」可以保存打印版。
 
 ## 离线使用
